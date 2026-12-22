@@ -1,8 +1,14 @@
 # Changelog
 
-## 2.0.0
+## 2.0.1
 
-Version is fixed until release; intermediate test builds retain 2.0.0.
+- Reworked the English setup guide with installation steps, exact admin field names, required credentials, and Hosted Page versus individual-method configuration.
+- Documented PayDo project credentials, JWT creation, Checkout IPN setup, and test-payment verification.
+- Added troubleshooting guidance for synchronization, invoice creation, callback verification, and missing logos.
+- Clarified non-destructive updates, uninstall data removal, and archive build/verification steps.
+- Updated package metadata to 2.0.1; payment behavior is unchanged from 2.0.0.
+
+## 2.0.0
 
 - Display synchronized method logos in the standard OpenCart payment picker without changing stored method names.
 - Added card callback transaction.id handling alongside existing transaction identifier formats.
